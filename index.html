@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Expense Tracker</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Smart Expense Tracker</h1>
+
+    <!-- CUSTOMIZATION -->
+    <div class="customization">
+
+        <select id="themeColor">
+            <option value="#E8B4B8">Blush Pink</option>
+            <option value="#BFD8C2">Mint</option>
+            <option value="#E6CFA3">Vanilla</option>
+            <option value="#CCD5AE">Sage</option>
+            <option value="#CDB4DB">Lavender</option>
+            <option value="#A2D2FF">Blue</option>
+        </select>
+
+        <select id="fontSelector">
+            <option value="'Poppins', sans-serif">Poppins</option>
+            <option value="Georgia">Georgia</option>
+            <option value="'Courier New'">Courier</option>
+        </select>
+
+        <button id="themeToggle">Toggle Dark Mode</button>
+
+    </div>
+
+    <!-- BALANCE -->
+    <div class="balance-card">
+        <h2>Total Balance</h2>
+        <p id="balance">₹0</p>
+    </div>
+
+    <!-- INPUT -->
+    <div class="form-section">
+
+        <input type="number" id="incomeAmount" placeholder="Income">
+        <button id="incomeBtn">Add Income</button>
+
+        <select id="category">
+            <option>Food</option>
+            <option>Travel</option>
+            <option>Shopping</option>
+            <option>Bills</option>
+            <option>Entertainment</option>
+        </select>
+
+        <input type="text" id="subcategory" placeholder="Subcategory (e.g. Zomato)">
+        <input type="number" id="amount" placeholder="Expense Amount">
+
+        <button id="addBtn">Add Expense</button>
+
+    </div>
+
+    <!-- LIST -->
+    <div class="expense-list">
+
+        <h2>Expenses</h2>
+
+        <button id="toggleBin">Show Recycle Bin</button>
+
+        <ul id="list"></ul>
+
+        <h3>Recycle Bin</h3>
+        <ul id="binList"></ul>
+
+    </div>
+
+    <!-- CHARTS -->
+    <div class="chart-container">
+        <canvas id="expenseChart"></canvas>
+    </div>
+
+    <div class="chart-container">
+        <canvas id="monthChart"></canvas>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

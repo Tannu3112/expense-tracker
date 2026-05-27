@@ -1,0 +1,74 @@
+body {
+    font-family: Poppins, sans-serif;
+    background: #f6f1e9;
+    margin: 0;
+    color: #333;
+}
+
+.container {
+    width: 90%;
+    max-width: 500px;
+    margin: 30px auto;
+}
+
+h1 {
+    text-align: center;
+}
+
+.balance-card,
+.form-section,
+.expense-list,
+.chart-container,
+.customization {
+    margin-top: 15px;
+    padding: 15px;
+    border-radius: 12px;
+    background: white;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+input, select, button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 8px;
+    box-sizing: border-box;
+}
+
+button {
+    background: #E8B4B8;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+li {
+    list-style: none;
+    padding: 10px;
+    margin-top: 8px;
+    background: #eee;
+    display: flex;
+    justify-content: space-between;
+}
+
+#binList {
+    display: none;
+}
+
+/* DARK MODE */
+.dark {
+    background: #121212;
+    color: white;
+}
+
+.dark .balance-card,
+.dark .form-section,
+.dark .expense-list,
+.dark .chart-container,
+.dark .customization {
+    background: #1e1e1e;
+    color: white;
+}
